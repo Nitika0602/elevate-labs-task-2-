@@ -1,0 +1,11 @@
+﻿# Compiled classes
+/out/
+
+# Editors/IDE
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
